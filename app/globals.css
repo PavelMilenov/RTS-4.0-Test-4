@@ -1,0 +1,179 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: dark;
+  --rts-bg: #070a08;
+  --rts-bg-2: #0b0f0d;
+  --rts-panel: #121715;
+  --rts-panel-2: #171d1a;
+  --rts-border: #3f4742;
+  --rts-text: #f4f4f5;
+  --rts-muted: #a1a1aa;
+  --rts-faint: #71717a;
+  --rts-amber: #f59e0b;
+  --rts-red: #ef4444;
+  --rts-green: #34d399;
+  background: var(--rts-bg);
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  min-height: 100%;
+  background: var(--rts-bg);
+}
+
+body {
+  min-height: 100vh;
+  margin: 0;
+  color: var(--rts-text);
+  background:
+    radial-gradient(circle at 18% 0%, rgba(245, 158, 11, 0.14), transparent 28rem),
+    radial-gradient(circle at 88% 12%, rgba(239, 68, 68, 0.10), transparent 24rem),
+    linear-gradient(rgba(7, 10, 8, 0.94), rgba(7, 10, 8, 0.98)),
+    url("/mapchart-map.png");
+  background-size: auto, auto, auto, cover;
+  background-attachment: fixed;
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI",
+    sans-serif;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button,
+a,
+input,
+select,
+textarea {
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  color: inherit;
+}
+
+input,
+select,
+textarea {
+  border-color: var(--rts-border);
+  background-color: #090d0b;
+  color: var(--rts-text);
+}
+
+button,
+input,
+select,
+textarea,
+a {
+  transition:
+    border-color 160ms ease,
+    background-color 160ms ease,
+    color 160ms ease,
+    box-shadow 160ms ease,
+    opacity 160ms ease;
+}
+
+input::placeholder,
+textarea::placeholder {
+  color: #71717a;
+}
+
+select option {
+  background: #090d0b;
+  color: var(--rts-text);
+}
+
+::selection {
+  background: rgba(245, 158, 11, 0.35);
+  color: white;
+}
+
+.rts-scrollbar {
+  scrollbar-color: rgba(245, 158, 11, 0.55) rgba(9, 13, 11, 0.8);
+}
+
+.map-grid {
+  background-image:
+    linear-gradient(rgba(34, 197, 94, 0.12) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(34, 197, 94, 0.12) 1px, transparent 1px);
+  background-size: 32px 32px;
+}
+
+@layer base {
+  body {
+    @apply bg-coal text-zinc-100;
+  }
+
+  main {
+    color: var(--rts-text);
+  }
+
+  a {
+    @apply text-inherit no-underline;
+  }
+
+  button,
+  input,
+  select,
+  textarea {
+    @apply rounded border border-steel bg-[#090d0b] text-zinc-100 outline-none;
+  }
+
+  input,
+  select,
+  textarea {
+    @apply focus:border-emerald-400 focus:ring-2 focus:ring-emerald-500/20;
+  }
+
+  input[type="checkbox"] {
+    @apply h-4 w-4 accent-amber-400;
+  }
+
+  input[type="color"] {
+    @apply h-10 min-w-12 p-1;
+  }
+
+  table {
+    @apply w-full border-collapse text-zinc-100;
+  }
+
+  th {
+    @apply border border-steel bg-zinc-950 px-3 py-2 text-left text-xs uppercase tracking-wide text-amber-300;
+  }
+
+  td {
+    @apply border border-zinc-800 bg-[#121715] px-3 py-2 text-zinc-200;
+  }
+
+  form,
+  article,
+  section,
+  aside {
+    border-color: var(--rts-border);
+  }
+
+  pre,
+  code {
+    @apply text-emerald-200;
+  }
+}
+
+@layer components {
+  .rts-field {
+    @apply rounded border border-steel bg-[#090d0b] px-3 py-2 text-zinc-100 placeholder:text-zinc-500 focus:border-emerald-400 focus:ring-2 focus:ring-emerald-500/20;
+  }
+
+  .rts-under-repair {
+    @apply rounded-md border border-amber-500/50 bg-amber-950/25 p-5 text-amber-100 shadow-[0_0_24px_rgba(245,158,11,0.12)];
+  }
+}

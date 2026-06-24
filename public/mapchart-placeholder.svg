@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" role="img" aria-label="MapChart placeholder">
+  <rect width="1600" height="900" fill="#d8ccb6"/>
+  <path d="M112 410c120-160 263-208 430-143 94 37 153 22 235-42 145-113 302-92 430 36 69 69 142 101 245 99 52-1 87 35 88 84 1 55-39 91-105 93-109 4-176 42-226 129-58 101-146 133-260 93-98-34-175-20-251 52-95 91-210 88-308-1-73-66-151-88-248-72-94 16-159-39-150-126 7-65 48-103 120-202z" fill="#b9c79d"/>
+  <path d="M227 352c88-41 191-25 278 26 76 44 161 44 230-3 127-86 272-83 385 8 70 57 144 81 231 71" fill="none" stroke="#748f7e" stroke-width="18" stroke-linecap="round"/>
+  <path d="M335 626c136-33 244-5 323 84M757 219c-36 132-16 236 60 313M1045 304c-50 123-45 237 16 342" fill="none" stroke="#8a7c66" stroke-width="10" stroke-linecap="round" opacity=".65"/>
+  <text x="80" y="830" font-family="Arial, sans-serif" font-size="42" fill="#5a5144">Replace with your MapChart image at public/mapchart.png</text>
+</svg>

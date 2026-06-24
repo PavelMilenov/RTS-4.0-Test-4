@@ -1,0 +1,12 @@
+{
+  "width": 21600,
+  "height": 10800,
+  "tileSize": 1024,
+  "columns": 22,
+  "rows": 11,
+  "format": "webp",
+  "basePath": "/map-background",
+  "coordinateSystem": "percent",
+  "sourceName": "HYP_HR_SR_W_DR.tif",
+  "version": 1
+}
